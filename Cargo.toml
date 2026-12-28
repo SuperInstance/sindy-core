@@ -1,11 +1,11 @@
 [package]
 name = "sindy-core"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.70"
 license = "MIT"
 description = "SINDy sparse identification of nonlinear dynamics via STLSQ, equations you can read"
 repository = "https://github.com/SuperInstance/sindy-core"
-keywords = ["sindy", "system-identification", "dynamics", "sparse-regression"]
+keywords = ["sindy", "sys-identification", "dynamics", "sparse-regression"]
 categories = ["science", "mathematics"]
 [dependencies]
